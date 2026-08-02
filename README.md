@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 I'm currently working on Project name : WanderHub<br>👨🏻‍💻 Full stack (MERN), Java , DSA, C, Python <br>🎥 Video editing <br>🎮 Video games<br>📍 India
+💻 I'm currently working on Project name : AcademIQ <br>👨🏻‍💻 Full stack (MERN), Java , DSA, C, Python <br>🎥 Video editing <br>🎮 Video games<br>📍 India
 
 
 ## 🌐 Socials:
