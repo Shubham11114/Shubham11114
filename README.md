@@ -10,6 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Shubham11114)
 [![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Shubham_11114)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Shubham11114/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shubhamv9546@gmail.com)
 
 ## 💻 Tech Stack
@@ -37,11 +38,12 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
-## 📊 GitHub Stats
+## 📊 GitHub & LeetCode Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shubham11114&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
 ![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Shubham11114&theme=dark&hide_border=false)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham11114&theme=dark&hide_border=false&layout=compact)
+![LeetCode Stats](https://leetcard.jacoblin.cool/Shubham11114?theme=dark&font=Karma&ext=heatmap)
 
 ## ✍️ Random Dev Quote
 
